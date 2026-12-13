@@ -1,0 +1,10 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1150" height="650" viewBox="0 0 1150 650" fill="none" xmlns="http://www.w3.org/2000/svg">
+<ellipse id="Powder blue wash" cx="575" cy="325" rx="575" ry="325" fill="url(#paint0_radial_0_15)"/>
+<defs>
+<radialGradient id="paint0_radial_0_15" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(575 325) scale(287.5 162.5)">
+<stop stop-color="#202F54" stop-opacity="0.95"/>
+<stop offset="0.6" stop-color="#1B2B49" stop-opacity="0.42"/>
+<stop offset="1" stop-color="#0D1424" stop-opacity="0"/>
+</radialGradient>
+</defs>
+</svg>

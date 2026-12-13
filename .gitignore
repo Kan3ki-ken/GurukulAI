@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Node
+node_modules/
+.svelte-kit/
+build/
+dist/
+.DS_Store
+
+# IDE/OS
+.vscode/
+.idea/
+*.log
+
+# Docker/local
+*.local
+
+# Local temp test data
+temp/

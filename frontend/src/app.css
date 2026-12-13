@@ -1,0 +1,555 @@
+/* Global base for GurukulAI (Figma: Plus Jakarta Sans) */
+:root {
+	--font-sans: 'Plus Jakarta Sans', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto,
+		Helvetica, Arial, sans-serif;
+
+	/* Light theme (default) */
+	--bg: #f4f5f7;
+	--bg-surface: #ffffff;
+	--bg-surface-2: #f8f9fb;
+	--bg-soft: #dce8f5;
+	--bg-muted: #eef2f7;
+
+	--text: #2a3550;
+	--text-muted: #55607a;
+	--text-subtle: #7a859c;
+
+	--border: #d5dce6;
+	--border-strong: #b9c5d8;
+
+	--accent: #2a3550;
+	--accent-contrast: #ffffff;
+	--accent-soft: #dce8f5;
+
+	--primary-btn: #2a3550;
+	--primary-btn-text: #ffffff;
+
+	--input-bg: #f8f9fb;
+	--input-border: #d5dce6;
+	--focus-ring: rgba(42, 53, 80, 0.12);
+
+	--shadow: 0px 12px 36px 0px rgba(42, 53, 80, 0.08);
+	--overlay: rgba(17, 24, 39, 0.35);
+
+	--danger: #b42318;
+	--danger-bg: #fef3f2;
+	--danger-border: #fecdca;
+
+	/* Landing-specific tokens (light mode variant) */
+	--hero-text: #2a3550;
+	--hero-muted: #55607a;
+	--hero-eyebrow: #55607a;
+	--prompt-bg: #ffffff;
+	--prompt-border: #d5dce6;
+	--prompt-shadow: 0px 10px 32px 0px rgba(42, 53, 80, 0.1);
+	--prompt-input: #2a3550;
+	--prompt-placeholder: #6f7b91;
+	--pill-bg: #e8eef8;
+	--pill-border: #d5dce6;
+	--pill-text: #2a3550;
+	--chip-text: #2a3550;
+	--chip-1-bg: #dbe7ff;
+	--chip-2-bg: #efe3f7;
+	--chip-3-bg: #ddefea;
+	--file-chip-bg: #eef3f9;
+	--file-chip-border: #d5dce6;
+	--file-chip-text: #2a3550;
+	--file-chip-muted: #55607a;
+	--wash-opacity: 0.55;
+	--brand-mark-bg: #2a3550;
+	--brand-mark-fg-filter: brightness(0) saturate(100%) invert(93%) sepia(11%) saturate(348%) hue-rotate(186deg) brightness(103%) contrast(96%);
+	--hero-mark-bg: #dce8f5;
+	--hero-mark-fg-filter: none;
+	--modal-bg: #ffffff;
+	--modal-text: #2a3550;
+	--modal-muted: #55607a;
+	--modal-border: #d5dce6;
+	--modal-icon-bg: #eef3f9;
+	--modal-primary-bg: #2a3550;
+	--modal-primary-text: #ffffff;
+	--modal-secondary-bg: #ffffff;
+	--modal-secondary-text: #2a3550;
+	--link: #2a3550;
+}
+
+html[data-theme='dark'] {
+	--bg: #0d1424;
+	--bg-surface: #172238;
+	--bg-surface-2: #1d2a42;
+	--bg-soft: #1b2a42;
+	--bg-muted: #223552;
+
+	--text: #edf3ff;
+	--text-muted: #b5c2db;
+	--text-subtle: #93a6c6;
+
+	--border: #3a4b69;
+	--border-strong: #4c6186;
+
+	--accent: #b6cbff;
+	--accent-contrast: #12213d;
+	--accent-soft: #223552;
+
+	--primary-btn: #b6cbff;
+	--primary-btn-text: #12213d;
+
+	--input-bg: #111b2f;
+	--input-border: #3a4b69;
+	--focus-ring: rgba(182, 203, 255, 0.18);
+
+	--shadow: 0px 12px 36px 0px rgba(3, 6, 17, 0.35);
+	--overlay: rgba(3, 6, 17, 0.6);
+
+	--danger: #fca5a5;
+	--danger-bg: #3a1d24;
+	--danger-border: #7f2d3a;
+
+	--hero-text: #edf3ff;
+	--hero-muted: #b5c2db;
+	--hero-eyebrow: #edf3ff;
+	--prompt-bg: #19253a;
+	--prompt-border: #3a4b69;
+	--prompt-shadow: 0px 10px 32px 0px rgba(3, 6, 17, 0.28);
+	--prompt-input: #edf3ff;
+	--prompt-placeholder: #b5c2db;
+	--pill-bg: #223552;
+	--pill-border: #3a4b69;
+	--pill-text: #edf3ff;
+	--chip-text: #edf3ff;
+	--chip-1-bg: #223552;
+	--chip-2-bg: #352b4b;
+	--chip-3-bg: #193c39;
+	--file-chip-bg: #223552;
+	--file-chip-border: #3a4b69;
+	--file-chip-text: #edf3ff;
+	--file-chip-muted: #b5c2db;
+	--wash-opacity: 1;
+	--brand-mark-bg: #b6cbff;
+	--brand-mark-fg-filter: none;
+	--hero-mark-bg: #b6cbff;
+	--hero-mark-fg-filter: none;
+	--modal-bg: #172238;
+	--modal-text: #edf3ff;
+	--modal-muted: #b5c2db;
+	--modal-border: #3a4b69;
+	--modal-icon-bg: #223552;
+	--modal-primary-bg: #b6cbff;
+	--modal-primary-text: #12213d;
+	--modal-secondary-bg: #223552;
+	--modal-secondary-text: #edf3ff;
+	--link: #b6cbff;
+}
+
+*,
+*::before,
+*::after {
+	box-sizing: border-box;
+}
+
+html,
+body {
+	margin: 0;
+	padding: 0;
+	min-height: 100%;
+}
+
+body {
+	font-family: var(--font-sans);
+	background: var(--bg);
+	color: var(--text);
+	-webkit-font-smoothing: antialiased;
+	-moz-osx-font-smoothing: grayscale;
+	text-rendering: optimizeLegibility;
+}
+
+img,
+svg {
+	display: block;
+}
+
+a {
+	color: inherit;
+	text-decoration: none;
+}
+
+button {
+	font: inherit;
+	color: inherit;
+	background: none;
+	border: none;
+	padding: 0;
+	margin: 0;
+	cursor: pointer;
+	-webkit-tap-highlight-color: transparent;
+}
+
+input {
+	font: inherit;
+	color: inherit;
+	margin: 0;
+}
+
+p,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+	margin: 0;
+}
+
+button:focus-visible,
+input:focus-visible,
+a:focus-visible {
+	outline: 2px solid var(--accent);
+	outline-offset: 2px;
+}
+
+/* ---------- Workflow primitives (dashboard, setup, library, lesson, path, progress) ---------- */
+
+.wf-card {
+	background: var(--bg-surface);
+	border: 1px solid var(--border);
+	border-radius: 18px;
+	box-shadow: var(--shadow);
+	padding: 22px;
+}
+
+.wf-card-soft {
+	background: var(--bg-surface-2);
+	border: 1px solid var(--border);
+	border-radius: 16px;
+	padding: 18px;
+}
+
+.wf-eyebrow {
+	font-size: 11px;
+	font-weight: 700;
+	letter-spacing: 1.3px;
+	text-transform: uppercase;
+	color: var(--text-subtle);
+}
+
+.wf-title {
+	font-size: 30px;
+	font-weight: 700;
+	letter-spacing: -0.9px;
+	line-height: 38px;
+	color: var(--text);
+}
+
+.wf-subtitle {
+	font-size: 15px;
+	line-height: 24px;
+	color: var(--text-muted);
+}
+
+.wf-section-title {
+	font-size: 18px;
+	font-weight: 700;
+	letter-spacing: -0.3px;
+	color: var(--text);
+}
+
+.wf-muted {
+	color: var(--text-muted);
+}
+
+.wf-small {
+	font-size: 12px;
+	color: var(--text-subtle);
+}
+
+.wf-btn {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	gap: 8px;
+	padding: 10px 18px;
+	border-radius: 9999px;
+	font-size: 14px;
+	font-weight: 600;
+	line-height: 20px;
+	border: 1px solid transparent;
+	cursor: pointer;
+	transition: filter 0.15s ease, transform 0.05s ease, background 0.15s ease;
+	white-space: nowrap;
+}
+
+.wf-btn:active {
+	transform: translateY(1px);
+}
+
+.wf-btn-primary {
+	background: var(--primary-btn);
+	color: var(--primary-btn-text);
+}
+
+.wf-btn-primary:hover {
+	filter: brightness(1.06);
+}
+
+.wf-btn-ghost {
+	background: var(--bg-surface);
+	color: var(--text);
+	border-color: var(--border);
+}
+
+.wf-btn-ghost:hover {
+	background: var(--bg-surface-2);
+}
+
+.wf-btn-soft {
+	background: var(--accent-soft);
+	color: var(--text);
+}
+
+.wf-btn-danger {
+	background: var(--danger-bg);
+	color: var(--danger);
+	border-color: var(--danger-border);
+}
+
+.wf-btn:disabled {
+	opacity: 0.55;
+	cursor: not-allowed;
+}
+
+.wf-label {
+	display: block;
+	font-size: 12px;
+	font-weight: 600;
+	letter-spacing: 0.2px;
+	color: var(--text-muted);
+	margin-bottom: 6px;
+}
+
+.wf-input,
+.wf-select,
+.wf-textarea {
+	width: 100%;
+	background: var(--input-bg);
+	border: 1px solid var(--input-border);
+	border-radius: 12px;
+	padding: 11px 13px;
+	font-size: 14px;
+	color: var(--text);
+	transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.wf-input::placeholder,
+.wf-textarea::placeholder {
+	color: var(--text-subtle);
+}
+
+.wf-input:focus,
+.wf-select:focus,
+.wf-textarea:focus {
+	outline: none;
+	border-color: var(--border-strong);
+	box-shadow: 0 0 0 4px var(--focus-ring);
+}
+
+.wf-textarea {
+	min-height: 110px;
+	resize: vertical;
+	line-height: 22px;
+}
+
+.wf-chip {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	padding: 5px 10px;
+	border-radius: 9999px;
+	font-size: 12px;
+	font-weight: 600;
+	background: var(--accent-soft);
+	color: var(--text);
+	border: 1px solid var(--border);
+	white-space: nowrap;
+}
+
+.wf-badge {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	padding: 4px 9px;
+	border-radius: 9999px;
+	font-size: 11px;
+	font-weight: 700;
+	letter-spacing: 0.3px;
+	text-transform: uppercase;
+	border: 1px solid transparent;
+}
+
+.wf-badge-queued,
+.wf-badge-processing {
+	background: var(--accent-soft);
+	color: var(--text);
+	border-color: var(--border);
+}
+
+.wf-badge-completed {
+	background: #ddefea;
+	color: #1d5c4d;
+	border-color: #b9e2d6;
+}
+
+.wf-badge-failed {
+	background: var(--danger-bg);
+	color: var(--danger);
+	border-color: var(--danger-border);
+}
+
+html[data-theme='dark'] .wf-badge-completed {
+	background: #193c39;
+	color: #9fe0cf;
+	border-color: #2c5c55;
+}
+
+.wf-progress {
+	height: 8px;
+	border-radius: 9999px;
+	background: var(--bg-muted);
+	overflow: hidden;
+}
+
+.wf-progress-bar {
+	height: 100%;
+	border-radius: 9999px;
+	background: var(--accent);
+	transition: width 0.4s ease;
+}
+
+.wf-empty {
+	padding: 34px 24px;
+	text-align: center;
+	border: 1px dashed var(--border-strong);
+	border-radius: 16px;
+	color: var(--text-muted);
+	font-size: 14px;
+}
+
+.wf-divider {
+	height: 1px;
+	background: var(--border);
+	border: 0;
+	margin: 0;
+}
+
+.wf-error {
+	padding: 12px 14px;
+	border-radius: 12px;
+	background: var(--danger-bg);
+	border: 1px solid var(--danger-border);
+	color: var(--danger);
+	font-size: 13px;
+	line-height: 20px;
+}
+
+.wf-backdrop {
+	position: fixed;
+	inset: 0;
+	z-index: 40;
+	background: var(--overlay);
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	padding: 24px;
+}
+
+.wf-modal {
+	width: 100%;
+	max-width: 420px;
+	background: var(--modal-bg);
+	color: var(--modal-text);
+	border: 1px solid var(--modal-border);
+	border-radius: 20px;
+	box-shadow: var(--shadow);
+	padding: 26px;
+}
+
+.wf-modal-title {
+	font-size: 20px;
+	font-weight: 700;
+	letter-spacing: -0.4px;
+}
+
+.wf-modal-copy {
+	margin-top: 8px;
+	font-size: 14px;
+	line-height: 22px;
+	color: var(--modal-muted);
+}
+
+.wf-modal-actions {
+	margin-top: 22px;
+	display: flex;
+	gap: 10px;
+	justify-content: flex-end;
+}
+
+/* Markdown rendering used by the classroom lesson. */
+.wf-prose {
+	font-size: 15px;
+	line-height: 26px;
+	color: var(--text-muted);
+}
+
+.wf-prose h1,
+.wf-prose h2,
+.wf-prose h3 {
+	color: var(--text);
+	margin: 22px 0 10px;
+	line-height: 1.3;
+	letter-spacing: -0.3px;
+}
+
+.wf-prose h1 {
+	font-size: 26px;
+}
+
+.wf-prose h2 {
+	font-size: 21px;
+}
+
+.wf-prose h3 {
+	font-size: 17px;
+}
+
+.wf-prose p {
+	margin: 0 0 14px;
+}
+
+.wf-prose ul,
+.wf-prose ol {
+	margin: 0 0 14px;
+	padding-left: 22px;
+}
+
+.wf-prose li {
+	margin-bottom: 6px;
+}
+
+.wf-prose strong {
+	color: var(--text);
+	font-weight: 700;
+}
+
+.wf-prose code {
+	font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+	font-size: 13px;
+	background: var(--bg-muted);
+	padding: 2px 5px;
+	border-radius: 6px;
+}
+
+.wf-prose blockquote {
+	margin: 0 0 14px;
+	padding: 10px 16px;
+	border-left: 3px solid var(--accent);
+	background: var(--bg-surface-2);
+	border-radius: 0 10px 10px 0;
+}
