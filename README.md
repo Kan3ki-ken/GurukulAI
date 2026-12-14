@@ -42,7 +42,7 @@ uv run uvicorn app.main:app --reload --port 8000
 
 API docs: http://localhost:8000/docs
 
-### Quick auth test
+### Quick authority Test
 
 ```bash
 # register
