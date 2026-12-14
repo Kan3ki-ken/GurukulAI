@@ -1,6 +1,6 @@
 # GurukulAI
 
-Monorepo for the GurukulAI learning platform.
+Monorepo for the GurukulAI learning/study platform.
 
 ## Structure
 
